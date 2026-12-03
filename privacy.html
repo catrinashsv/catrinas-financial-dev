@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How the private Catrinas Financial DEV integration accesses and handles Google Drive data.">
+  <meta name="referrer" content="no-referrer">
+  <title>Privacy Policy | Catrinas Financial DEV</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html">Catrinas Financial <span>DEV</span></a>
+      <nav aria-label="Primary navigation"><a href="index.html">Overview</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a></nav>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <header class="article-head">
+      <h1>Privacy policy</h1>
+      <p>Effective December 3, 2026</p>
+      <p class="lead">How Catrinas Financial DEV handles Google Drive data.</p>
+    </header>
+    <article class="prose">
+      <section>
+        <h2>Google Drive access</h2>
+        <p>Catrinas, LLC operates this private development integration. It requests Google Drive’s <code>drive.file</code> permission, which applies to files the operator authorizes for the integration and files it creates. The integration checks the Google account used for authorization.</p>
+        <p>Depending on the approved operation, the integration may access file contents, identifiers, parent folders, ownership information, file types, sizes, checksums, and application-specific metadata. It uses this information to verify file access and references, test controlled uploads and downloads, prevent duplicate uploads, and validate backup and recovery.</p>
+      </section>
+      <section>
+        <h2>Storage and retention</h2>
+        <p>Drive files remain in the Catrinas Google Drive account under its existing ownership and sharing settings. The local integration uses short-lived access tokens during interactive checks. If offline access is enabled, the refresh credential is stored in a private location controlled by the operator.</p>
+        <p>Private inventories and recovery records may retain file identifiers, metadata, verification results, and, when a backup is authorized, copies of files. These records are kept for operational and recovery needs and are not published on this documentation site.</p>
+      </section>
+      <section>
+        <h2>Use and disclosure</h2>
+        <p>Google processes authorization and file requests through its OAuth, Drive, and Picker services. Catrinas, LLC uses Google Drive data only for the development, validation, and recovery functions described here. It does not disclose this data to unrelated third parties except as permitted by Google’s Limited Use requirements and applicable law. Catrinas, LLC does not sell Google user data or use it for advertising.</p>
+        <p>Catrinas Financial DEV’s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+      </section>
+      <section>
+        <h2>Revocation and removal</h2>
+        <p>The operator can revoke the integration’s access in <a href="https://myaccount.google.com/connections">Google Account third-party connections</a>. Revocation stops future access through that grant. It does not remove Drive files or automatically erase previously retained copies. Contact Catrinas to request removal of locally retained copies or credentials. Catrinas will review the request against applicable operational, recovery, and retention obligations.</p>
+      </section>
+      <section>
+        <h2>Public documentation hosting</h2>
+        <p>This documentation is hosted on GitHub Pages. GitHub logs and stores visitor IP addresses for security. The pages use no analytics scripts, advertising, or cookies of their own. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for GitHub’s practices.</p>
+      </section>
+      <section>
+        <h2>Contact</h2>
+        <p>For questions about data use, retention, or removal, email <a href="mailto:catrinas.hsv@gmail.com">catrinas.hsv@gmail.com</a>.</p>
+      </section>
+    </article>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <span>Catrinas Financial DEV</span>
+      <nav aria-label="Footer navigation"><a href="index.html">Overview</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a></nav>
+      <a href="mailto:catrinas.hsv@gmail.com">Contact support</a>
+    </div>
+  </footer>
+</body>
+</html>
